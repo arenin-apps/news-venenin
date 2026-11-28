@@ -1,28 +1,4 @@
 {
-  "https://www.timeout.com/uk/news/coolest-neighbourhoods-2026-bristol-old-market-110626": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-06T13:36:24.891Z",
-    "arenin": 10566
-  },
-  "https://www.timeout.com/london/news/tube-and-train-strikes-christmas-winter-2026-2027-full-list-of-dates-and-lines-110626": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-06T13:38:17.834Z",
-    "arenin": 10568
-  },
-  "https://londonist.com/london/transport/tube-strikes-london-christmas-2026-november-december-january-2027": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-06T13:40:53.431Z",
-    "arenin": 10570
-  },
-  "https://www.mylondon.news/news/west-london-news/richmond-council-fines-man-100-34872978": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-06T13:41:21.586Z",
-    "arenin": 10572
-  },
   "https://www.timeout.com/london/news/worlds-most-visited-museums-2025-natural-history-british-110626": {
     "estado": "ok",
     "intentos": 1,
@@ -358,5 +334,29 @@
     "intentos": 1,
     "fecha": "2026-11-26T01:00:12.591Z",
     "arenin": 10765
+  },
+  "https://secretldn.com/next-tube-strikes-london-everything-you-need-know/": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-11-28T17:07:37.219Z",
+    "arenin": 10772
+  },
+  "https://www.timeout.com/uk/hotels/the-swan-at-streatley": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-11-28T17:10:31.370Z",
+    "arenin": 10774
+  },
+  "https://www.timeout.com/london/news/professor-green-soho-restaurant-proper-good-closed-112826": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-11-28T17:16:09.442Z",
+    "arenin": 10776
+  },
+  "https://londonist.com/london/features/charles-iii-postbox-london": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-11-28T17:21:30.349Z",
+    "arenin": 10778
   }
 }
