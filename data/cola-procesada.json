@@ -1,22 +1,4 @@
 {
-  "https://www.timeout.com/london/news/worlds-most-visited-museums-2025-natural-history-british-110626": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-06T16:28:48.571Z",
-    "arenin": 10581
-  },
-  "https://secretldn.com/mercato-batt/": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-07T15:00:31.688Z",
-    "arenin": 10584
-  },
-  "https://www.timeout.com/uk/news/leeds-train-station-300-million-transformation-110626": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-07T15:01:20.743Z",
-    "arenin": 10586
-  },
   "https://www.timeout.com/london/news/worlds-best-luxury-hotel-brand-mandarin-oriental-110726": {
     "estado": "ok",
     "intentos": 1,
@@ -358,5 +340,17 @@
     "intentos": 1,
     "fecha": "2026-11-28T17:21:30.349Z",
     "arenin": 10778
+  },
+  "https://www.timeout.com/london/news/quietest-london-underground-station-112926": {
+    "estado": "error",
+    "intentos": 1,
+    "fecha": "2026-11-29T22:48:36.187Z",
+    "arenin": 10888
+  },
+  "https://londonist.com/london/history/the-life-and-death-of-a-sweary-parrot": {
+    "estado": "error",
+    "intentos": 1,
+    "fecha": "2026-11-29T22:49:30.743Z",
+    "arenin": 10890
   }
 }
