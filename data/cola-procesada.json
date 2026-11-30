@@ -342,15 +342,21 @@
     "arenin": 10778
   },
   "https://www.timeout.com/london/news/quietest-london-underground-station-112926": {
-    "estado": "error",
-    "intentos": 1,
-    "fecha": "2026-11-29T22:48:36.187Z",
+    "estado": "ok",
+    "intentos": 2,
+    "fecha": "2026-11-30T08:51:58.644Z",
     "arenin": 10888
   },
   "https://londonist.com/london/history/the-life-and-death-of-a-sweary-parrot": {
-    "estado": "error",
-    "intentos": 1,
-    "fecha": "2026-11-29T22:49:30.743Z",
+    "estado": "ok",
+    "intentos": 2,
+    "fecha": "2026-11-30T08:52:54.423Z",
     "arenin": 10890
+  },
+  "https://www.mylondon.news/news/east-london-news/girl-16-killed-newham-home-34982801": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-11-30T08:54:05.855Z",
+    "arenin": 10892
   }
 }
