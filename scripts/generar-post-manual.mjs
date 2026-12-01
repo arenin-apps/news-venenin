@@ -363,6 +363,14 @@ function construirPieGuia({ url, nombre }) {
     '<p><strong>Última revisión:</strong> ' + fecha + '</p></div>';
 }
 
+// Pie de las noticias: fuente original enlazada (exigido por la politica editorial y por AdSense).
+const NOMBRES_FUENTE = { 'timeout.com': 'Time Out', 'londonist.com': 'Londonist', 'mylondon.news': 'MyLondon', 'secretldn.com': 'Secret London', 'standard.co.uk': 'Evening Standard', 'bbc.co.uk': 'BBC', 'bbc.com': 'BBC', 'theguardian.com': 'The Guardian', 'tfl.gov.uk': 'TfL', 'gov.uk': 'GOV.UK' };
+function construirFuenteNoticia({ url, dominio }) {
+  const clave = Object.keys(NOMBRES_FUENTE).find(d => dominio === d || dominio.endsWith('.' + d));
+  const nombre = clave ? NOMBRES_FUENTE[clave] : dominio;
+  return '<p style="font-size:15px;margin-top:28px;padding-top:14px;border-top:1px solid #e2e8f0;">Fuente: <a href="' + escaparHtml(url) + '" target="_blank" rel="noopener">' + escaparHtml(nombre) + '</a>. Nota elaborada por el Equipo VENenIN a partir de esta información, con contexto para la comunidad venezolana en el Reino Unido.</p>';
+}
+
 function construirBloqueImagen({ id, url, alt, fotografo }) {
   const figcaption = fotografo
     ? `<figcaption class="wp-element-caption">Foto: ${escaparHtml(fotografo)} / Pexels</figcaption>`
@@ -587,7 +595,8 @@ async function main() {
   const partesHtml = [
     ADSENSE_ACTIVO ? ADSENSE_BANNER : null,
     creditoFoto,
-    `${construirCuerpoHtml(POST_TIPO === 'guia' ? { ...generado, pieGuia: construirPieGuia({ url: POST_URL, nombre: generado.fuenteOficialNombre || dominioOrigen }) } : generado)}${ADSENSE_ACTIVO ? String.fromCharCode(10) + adsenseInArticle() : ""}`
+    `${construirCuerpoHtml(POST_TIPO === 'guia' ? { ...generado, pieGuia: construirPieGuia({ url: POST_URL, nombre: generado.fuenteOficialNombre || dominioOrigen }) } : generado)}${ADSENSE_ACTIVO ? String.fromCharCode(10) + adsenseInArticle() : ""}`,
+    POST_TIPO === 'guia' ? null : construirFuenteNoticia({ url: POST_URL, dominio: dominioOrigen })
   ].filter(Boolean).join('\n\n')
   // El sitio ya no usa WPBakery (migro a Astra): el HTML va en un bloque Gutenberg wp:html, como las demas notas.
   const content = `<!-- wp:html -->\n${partesHtml}\n<!-- /wp:html -->`;
