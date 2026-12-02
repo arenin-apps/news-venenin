@@ -1,34 +1,4 @@
 {
-  "https://www.timeout.com/london/news/worlds-best-luxury-hotel-brand-mandarin-oriental-110726": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-07T15:04:04.736Z",
-    "arenin": 10588
-  },
-  "https://londonist.com/london/architecture/brixton-buildings-underrated": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-07T15:04:39.382Z",
-    "arenin": 10590
-  },
-  "https://www.mylondon.news/news/north-london-news/police-name-two-teenagers-charged-34877685": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-07T15:08:11.700Z",
-    "arenin": 10592
-  },
-  "https://www.timeout.com/london/theatre/london-musicals": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-08T15:29:58.842Z",
-    "arenin": 10594
-  },
-  "https://londonist.com/london/things-to-do/shire-horse-sunday-hampton-court-palace": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-08T15:30:24.715Z",
-    "arenin": 10596
-  },
   "https://secretldn.com/mardys-mayfair-sandwich-shop-berenjak-persian-restaurant-london-collab/": {
     "estado": "ok",
     "intentos": 1,
@@ -358,5 +328,35 @@
     "intentos": 1,
     "fecha": "2026-11-30T08:54:05.855Z",
     "arenin": 10892
+  },
+  "https://secretldn.com/hugh-jackman-is-returning-to-the-west-end-in-2027/": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-02T21:55:16.624Z",
+    "arenin": 10901
+  },
+  "https://www.timeout.com/uk/news/4-exciting-new-train-routes-december-13-120126": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-02T21:56:41.323Z",
+    "arenin": 10903
+  },
+  "https://www.timeout.com/london/theatre/robin-hood-and-the-merry-mandem-review": {
+    "estado": "error",
+    "intentos": 1,
+    "fecha": "2026-12-02T22:01:31.086Z",
+    "arenin": 10905
+  },
+  "https://londonist.com/london/features/michael-caine-london": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-02T22:04:15.582Z",
+    "arenin": 10907
+  },
+  "https://www.mylondon.news/whats-on/whats-on-news/daddy-vegos-legendary-notting-hill-34995435": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-02T22:06:56.419Z",
+    "arenin": 10909
   }
 }
