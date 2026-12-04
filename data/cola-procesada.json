@@ -1,34 +1,4 @@
 {
-  "https://secretldn.com/mardys-mayfair-sandwich-shop-berenjak-persian-restaurant-london-collab/": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-09T19:02:39.670Z",
-    "arenin": 10598
-  },
-  "https://londonist.com/london/weekend/things-to-do-in-london-this-weekend-14-15-november-2026": {
-    "estado": "ok",
-    "intentos": 2,
-    "fecha": "2026-11-10T02:52:12.191Z",
-    "arenin": 10600
-  },
-  "https://www.mylondon.news/news/transport/london-underground-live-4-tube-34882603": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-09T19:09:01.393Z",
-    "arenin": 10602
-  },
-  "https://www.timeout.com/uk/news/best-places-live-near-london-muddy-stilettos-2026-111126": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-11T16:30:05.978Z",
-    "arenin": 10612
-  },
-  "https://www.timeout.com/london/news/new-community-sauna-plans-highams-park-111126": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-11-11T16:30:33.433Z",
-    "arenin": 10614
-  },
   "https://londonist.com/london/things-to-do/where-to-hold-an-office-party-in-london": {
     "estado": "ok",
     "intentos": 1,
@@ -358,5 +328,35 @@
     "intentos": 1,
     "fecha": "2026-12-02T22:06:56.419Z",
     "arenin": 10909
+  },
+  "https://secretldn.com/geminids-meteor-shower-december-2026/": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-04T13:56:08.956Z",
+    "arenin": 10911
+  },
+  "https://www.timeout.com/uk/news/british-restaurants-added-michelin-guide-november-2026-120326": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-04T13:57:01.632Z",
+    "arenin": 10913
+  },
+  "https://www.timeout.com/london/theatre/christmas-theatre-shows-for-kids": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-04T13:57:35.699Z",
+    "arenin": 10915
+  },
+  "https://londonist.com/london/art-and-photography/unseen-photos-pink-floyd-battersea-pig-algie": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-04T13:58:25.263Z",
+    "arenin": 10917
+  },
+  "https://www.mylondon.news/news/zone-1-news/luxury-housing-developer-scraps-promise-35005453": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-04T13:59:13.173Z",
+    "arenin": 10919
   }
 }
