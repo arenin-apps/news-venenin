@@ -1,16 +1,4 @@
 {
-  "https://www.timeout.com/london/bars-and-pubs/clerkenwell-pubs": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-12-11T06:06:00.788Z",
-    "arenin": 11011
-  },
-  "https://londonist.com/london/christmas-in-london/things-to-do-in-london-between-christmas-and-new-year": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-12-11T06:07:05.406Z",
-    "arenin": 11013
-  },
   "https://www.mylondon.news/news/north-london-news/construction-worker-61-died-instantly-35036350": {
     "estado": "ok",
     "intentos": 1,
@@ -358,5 +346,17 @@
     "intentos": 1,
     "fecha": "2026-12-28T19:22:57.921Z",
     "arenin": 11191
+  },
+  "https://www.timeout.com/uk/news/maximise-annual-leave-2027-122926": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-29T22:19:14.881Z",
+    "arenin": 11193
+  },
+  "https://londonist.com/london/things-to-do/things-to-do-in-london-in-january": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2026-12-29T22:20:56.626Z",
+    "arenin": 11195
   }
 }
