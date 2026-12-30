@@ -342,9 +342,9 @@
     "arenin": 11197
   },
   "https://www.timeout.com/london/news/e5-bakehouse-bakery-london-fields-reopening-early-2027-123026": {
-    "estado": "error",
-    "intentos": 1,
-    "fecha": "2026-12-30T16:33:39.283Z",
+    "estado": "ok",
+    "intentos": 2,
+    "fecha": "2026-12-30T22:20:17.894Z",
     "arenin": 11199
   },
   "https://londonist.com/london/best-of-london/12-predictions-for-london-in-2027": {
