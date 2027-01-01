@@ -1,28 +1,4 @@
 {
-  "https://www.mylondon.news/news/zone-1-news/government-learning-sadiq-khan-fighting-35045809": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-12-13T08:52:15.395Z",
-    "arenin": 11031
-  },
-  "https://www.timeout.com/london/news/best-hotel-for-christmas-2026-claridges-mayfair-121326": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-12-14T03:57:24.767Z",
-    "arenin": 11033
-  },
-  "https://londonist.com/london/things-to-do/rebellious-walk-east-london": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-12-14T03:59:33.835Z",
-    "arenin": 11035
-  },
-  "https://www.mylondon.news/news/south-london-news/croydon-paramedic-who-delivered-christmas-35038512": {
-    "estado": "ok",
-    "intentos": 1,
-    "fecha": "2026-12-14T04:00:35.975Z",
-    "arenin": 11037
-  },
   "https://secretldn.com/london-cinema-museum-saved/": {
     "estado": "ok",
     "intentos": 1,
@@ -358,5 +334,29 @@
     "intentos": 1,
     "fecha": "2026-12-31T16:44:19.536Z",
     "arenin": 11211
+  },
+  "https://secretldn.com/2027-new-year-honours-list-londoners/": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2027-01-01T22:26:09.686Z",
+    "arenin": 11213
+  },
+  "https://www.timeout.com/london/restaurants/the-best-new-restaurants-in-london": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2027-01-01T22:29:43.327Z",
+    "arenin": 11215
+  },
+  "https://londonist.com/london/things-to-do/challenge-events-london-this-year-sign-up": {
+    "estado": "error",
+    "intentos": 1,
+    "fecha": "2027-01-01T22:35:02.204Z",
+    "arenin": 11217
+  },
+  "https://www.mylondon.news/news/south-london-news/second-teenager-charged-over-murder-35125744": {
+    "estado": "ok",
+    "intentos": 1,
+    "fecha": "2027-01-01T22:35:26.031Z",
+    "arenin": 11219
   }
 }
